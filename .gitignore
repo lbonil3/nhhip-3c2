@@ -2,3 +2,4 @@ raw/
 *.zip
 *.pdf
 __pycache__/
+tools/search/rid.db
