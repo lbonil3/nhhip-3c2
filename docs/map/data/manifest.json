@@ -1,0 +1,272 @@
+[
+ {
+  "id": "roadway",
+  "label": "Proposed edge of pavement",
+  "file": "roadway.json",
+  "bytes": 83593,
+  "lines": 1329,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "bridges",
+  "label": "Proposed bridges",
+  "file": "bridges.json",
+  "bytes": 72281,
+  "lines": 666,
+  "polys": 134,
+  "points": 0
+ },
+ {
+  "id": "walls",
+  "label": "Retaining walls",
+  "file": "walls.json",
+  "bytes": 9782,
+  "lines": 170,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "noise",
+  "label": "Noise barriers",
+  "file": "noise.json",
+  "bytes": 1282,
+  "lines": 20,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "ponds",
+  "label": "Ponds and south canal",
+  "file": "ponds.json",
+  "bytes": 43615,
+  "lines": 518,
+  "polys": 74,
+  "points": 0
+ },
+ {
+  "id": "drain3b",
+  "label": "3B-1 drainage (by others)",
+  "file": "drain3b.json",
+  "bytes": 5495,
+  "lines": 110,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "rail",
+  "label": "Railroad work",
+  "file": "rail.json",
+  "bytes": 8217,
+  "lines": 85,
+  "polys": 4,
+  "points": 0
+ },
+ {
+  "id": "metro",
+  "label": "METRO rail",
+  "file": "metro.json",
+  "bytes": 2042,
+  "lines": 26,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "hardy",
+  "label": "Future Hardy Toll Road",
+  "file": "hardy.json",
+  "bytes": 7276,
+  "lines": 53,
+  "polys": 3,
+  "points": 0
+ },
+ {
+  "id": "sup",
+  "label": "Shared-use paths",
+  "file": "sup.json",
+  "bytes": 8132,
+  "lines": 98,
+  "polys": 9,
+  "points": 0
+ },
+ {
+  "id": "removals",
+  "label": "Removals",
+  "file": "removals.json",
+  "bytes": 124719,
+  "lines": 2445,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "align",
+  "label": "Alignments",
+  "file": "align.json",
+  "bytes": 22993,
+  "lines": 232,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "streets",
+  "label": "Cross streets",
+  "file": "streets.json",
+  "bytes": 55542,
+  "lines": 590,
+  "polys": 103,
+  "points": 0
+ },
+ {
+  "id": "row_prop",
+  "label": "Proposed ROW",
+  "file": "row_prop.json",
+  "bytes": 5572,
+  "lines": 99,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "row_exist",
+  "label": "Existing ROW",
+  "file": "row_exist.json",
+  "bytes": 9171,
+  "lines": 95,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "parcel_acq",
+  "label": "Parcels acquired",
+  "file": "parcel_acq.json",
+  "bytes": 12314,
+  "lines": 10,
+  "polys": 59,
+  "points": 0
+ },
+ {
+  "id": "parcel_neg",
+  "label": "Parcels in negotiation",
+  "file": "parcel_neg.json",
+  "bytes": 4786,
+  "lines": 0,
+  "polys": 19,
+  "points": 0
+ },
+ {
+  "id": "parcel_hold",
+  "label": "Parcels on hold",
+  "file": "parcel_hold.json",
+  "bytes": 1026,
+  "lines": 0,
+  "polys": 2,
+  "points": 0
+ },
+ {
+  "id": "access_denial",
+  "label": "Access denial",
+  "file": "access_denial.json",
+  "bytes": 7099,
+  "lines": 135,
+  "polys": 4,
+  "points": 0
+ },
+ {
+  "id": "rr_easement",
+  "label": "Railroad ROW / easements",
+  "file": "rr_easement.json",
+  "bytes": 5936,
+  "lines": 93,
+  "polys": 2,
+  "points": 0
+ },
+ {
+  "id": "u_electric",
+  "label": "Electric",
+  "file": "u_electric.json",
+  "bytes": 489899,
+  "lines": 9250,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "u_gas",
+  "label": "Gas",
+  "file": "u_gas.json",
+  "bytes": 301750,
+  "lines": 6207,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "u_telecom",
+  "label": "Telecom / fiber",
+  "file": "u_telecom.json",
+  "bytes": 1242030,
+  "lines": 23285,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "u_water",
+  "label": "Water",
+  "file": "u_water.json",
+  "bytes": 175257,
+  "lines": 3376,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "u_ww",
+  "label": "Wastewater",
+  "file": "u_ww.json",
+  "bytes": 224973,
+  "lines": 4435,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "u_storm",
+  "label": "Storm sewer (City)",
+  "file": "u_storm.json",
+  "bytes": 64839,
+  "lines": 989,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "u_abandoned",
+  "label": "Abandoned utilities",
+  "file": "u_abandoned.json",
+  "bytes": 3431196,
+  "lines": 71908,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "sewer_big",
+  "label": "120/132-inch sanitary sewers",
+  "file": "sewer_big.json",
+  "bytes": 1115,
+  "lines": 2,
+  "polys": 0,
+  "points": 0
+ },
+ {
+  "id": "historic",
+  "label": "Historic properties",
+  "file": "historic.json",
+  "bytes": 3785,
+  "lines": 0,
+  "polys": 0,
+  "points": 28
+ },
+ {
+  "id": "historic_dist",
+  "label": "Historic districts",
+  "file": "historic_dist.json",
+  "bytes": 6728,
+  "lines": 0,
+  "polys": 10,
+  "points": 0
+ }
+]

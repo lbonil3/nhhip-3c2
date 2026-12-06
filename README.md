@@ -1,5 +1,7 @@
 # NHHIP 3C-2 — RID analysis
 
+Site: https://lbonil3.github.io/nhhip-3c2/ (portal + interactive map, served from `docs/`)
+
 Working repo for analyzing TxDOT's North Houston Highway Improvement Project (NHHIP) Segment 3C-2 design-build procurement (I-10 / I-69 / I-45 interchange, Houston).
 
 - Briefing (live doc): https://claude.ai/artifact/FJdyzF8AVQSGwtrQgFzrbp — tabs: Project briefing, RID analysis, Drainage deep dive, As-built index

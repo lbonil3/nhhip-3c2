@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NHHIP 3C-2 — Portal del proyecto</title>
+<style>
+  :root{
+    --bg:#f6f4ef; --panel:#ffffff; --ink:#1d1f22; --muted:#5d6168; --line:#e2ded4;
+    --accent:#0b5c7a; --accent-soft:#e3eff3; --bad:#b3261e; --bad-soft:#fbe9e7; --warn:#8a5a00; --warn-soft:#fdf1d8;
+    --radius:10px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#151719; --panel:#1e2124; --ink:#ecebe7; --muted:#a4a8ad; --line:#30343a;
+      --accent:#6cc0dc; --accent-soft:#17313a; --bad:#ff8a80; --bad-soft:#3a1f1d; --warn:#f2c46b; --warn-soft:#3a2f17; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  a{color:var(--accent)}
+  .wrap{max-width:1080px;margin:0 auto;padding:40px 20px 64px}
+  header .kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(28px,4.5vw,42px);line-height:1.15;margin:0 0 10px}
+  .lede{color:var(--muted);max-width:760px;margin:0}
+  h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:44px 0 14px;font-weight:600}
+  .grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;transition:border-color .15s, transform .15s}
+  a.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+  .card .t{font-weight:600;font-size:17px;color:var(--ink)}
+  .card .d{color:var(--muted);font-size:14px}
+  .card .go{margin-top:auto;padding-top:8px;color:var(--accent);font-size:14px;font-weight:600}
+  .tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);align-self:flex-start}
+  .finding{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);padding:16px 18px}
+  .finding.bad{border-left-color:var(--bad)}
+  .finding.warn{border-left-color:var(--warn)}
+  .finding .n{font-family:Georgia,serif;font-size:30px;line-height:1.1;font-variant-numeric:tabular-nums}
+  .finding.bad .n{color:var(--bad)} .finding.warn .n{color:var(--warn)}
+  .finding .h{font-weight:600;margin:6px 0 4px}
+  .finding p{margin:0;color:var(--muted);font-size:14px}
+  table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:14px}
+  th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600}
+  tr:last-child td{border-bottom:none}
+  code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:var(--accent-soft);padding:1px 5px;border-radius:4px;word-break:break-word}
+  .scroll{overflow-x:auto}
+  .note{font-size:13px;color:var(--muted);margin-top:12px}
+  footer{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="kicker">TxDOT · North Houston Highway Improvement Project</p>
+  <h1>NHHIP Segmento 3C-2 — portal del proyecto</h1>
+  <p class="lede">Interchange I-10 / I-69 / I-45 en el centro de Houston, procuración design-build. Aquí está todo lo que armamos a partir de los documentos públicos de TxDOT: el análisis de los RIDs, el mapa, las utilidades y los chequeos de drenaje.</p>
+</header>
+
+<h2>Herramientas en línea</h2>
+<div class="grid">
+  <a class="card" href="https://claude.ai/artifact/FJdyzF8AVQSGwtrQgFzrbp" target="_blank" rel="noopener">
+    <span class="tag">Documento · claude.ai</span>
+    <span class="t">Briefing y análisis</span>
+    <span class="d">Resumen del proyecto, análisis de los 35 paquetes del RID, deep dive de drenaje e índice de as-builts.</span>
+    <span class="go">Abrir el doc →</span>
+  </a>
+  <a class="card" href="map/">
+    <span class="tag">Mapa</span>
+    <span class="t">Mapa interactivo</span>
+    <span class="d">Capas de los KMZ del RID: esquemático, derecho de vía propuesto, ferrocarril, utilidades eléctricas y más.</span>
+    <span class="go">Abrir el mapa →</span>
+  </a>
+  <a class="card" href="https://claude.ai/artifact/1NDTu6qaXW5Rq6sxr8rNs3" target="_blank" rel="noopener">
+    <span class="tag">Dashboard · claude.ai</span>
+    <span class="t">Utilidades y conflictos</span>
+    <span class="d">Matriz de conflictos de TxDOT (13-feb-2026) por dueño, tipo y estación, más los pozos SUE nivel A. Los datos también están en <code>data/ucm_2026-02-13.csv</code> del repo.</span>
+    <span class="go">Abrir el dashboard →</span>
+  </a>
+  <a class="card" href="https://github.com/lbonil3/nhhip-3c2" target="_blank" rel="noopener">
+    <span class="tag">Código</span>
+    <span class="t">Repo en GitHub</span>
+    <span class="d">Scripts, índices, el buscador, el monitor, el balance de ponds y el chequeo de bombas.</span>
+    <span class="go">Abrir el repo →</span>
+  </a>
+</div>
+
+<h2>Hallazgos principales</h2>
+<div class="grid">
+  <div class="finding bad">
+    <div class="n">62%</div>
+    <div class="h">Estación de bombeo I-10</div>
+    <p>La capacidad firme del diseño 2026 es de 192,000 gpm (428 cfs). Escalando el estudio de 2018 a Atlas 14 (17.0 in), el criterio Q100 × 1.25 pide unos 686 cfs. El diseño de 2018 tenía 527 cfs. Es un chequeo rápido, no un modelo SWMM.</p>
+  </div>
+  <div class="finding bad">
+    <div class="n">134–234 ac-ft</div>
+    <div class="h">Déficit de detención en Pond A</div>
+    <p>Pond A bajó de 450 ac-ft (2018) a ~350 (2020) y a 229 bajo el WSEL (adenda 3B, 2024). El 3B ahora necesita 213 ac-ft, así que a 3C + 3D les queda muy poco.</p>
+  </div>
+  <div class="finding warn">
+    <div class="n">424 de 624</div>
+    <div class="h">Utilidades con conflicto potencial</div>
+    <p>CenterPoint y AT&amp;T tienen la mayoría. Gran parte de la matriz sigue en SUE nivel D, o sea solo registros sin verificar en campo.</p>
+  </div>
+  <div class="finding warn">
+    <div class="n">12–13.5 ft</div>
+    <div class="h">Agua subterránea</div>
+    <p>Es la carga de agua por encima del fondo de los muros de la sección deprimida, según los datos geotécnicos del RID.</p>
+  </div>
+  <div class="finding">
+    <div class="n">24 parcelas</div>
+    <div class="h">Derecho de vía</div>
+    <p>La meta de adquisición es el 30-nov-2027.</p>
+  </div>
+  <div class="finding">
+    <div class="n">30%</div>
+    <div class="h">Varianza de UPRR</div>
+    <p>Union Pacific otorgó una varianza para los 10 pasos elevados de West Belt. Hay cinco cruces a nivel en St. Arnold: tres se reconstruyen y dos se eliminan.</p>
+  </div>
+</div>
+<p class="note">Otro punto a revisar: los cross drains de 2018 usan sifones invertidos, y TxDOT los excluye como ATC. Atlas 15 de NOAA todavía no está publicado (se espera a finales de 2026) y, según el VRA, podría reemplazar a Atlas 14 en proyectos que no han pasado el 30% de diseño.</p>
+
+<h2>Herramientas del repo (se corren en tu compu)</h2>
+<div class="scroll">
+<table>
+  <thead><tr><th>Herramienta</th><th>Para qué sirve</th><th>Cómo se usa</th></tr></thead>
+  <tbody>
+    <tr><td>Buscador de RIDs</td><td>Búsqueda de texto en todos los documentos del RID y de la procuración, con el paquete y la página</td><td><code>python tools/search/search.py "pump station"</code><br>Web local: <code>python tools/search/serve.py</code></td></tr>
+    <tr><td>Monitor de TxDOT</td><td>Detecta cambios en las páginas de 3C-2 y en los archivos de Box. Corre solo todos los días a la 1:37 pm y te avisa en español.</td><td><code>python tools/monitor/monitor.py --dry-run</code></td></tr>
+    <tr><td>Balance de ponds</td><td>Detención del Segmento 3 con escenarios de Pond A (450 / 350 / 229 ac-ft)</td><td><code>tools/ponds/Balance_Ponds_Seg3.xlsx</code></td></tr>
+    <tr><td>Chequeo de bombas</td><td>Capacidad firme contra Q100 × 1.25, con bombas fuera de servicio</td><td><code>python tools/pump/pump_check.py --p100 17.0</code></td></tr>
+    <tr><td>Parser de utilidades</td><td>Convierte la matriz de conflictos y los pozos SUE a CSV</td><td><code>python tools/utilities/parse_ucm.py</code></td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Fuentes de TxDOT</h2>
+<div class="links">
+  <a href="https://www.txdot.gov/business/road-bridge-maintenance/alternative-delivery/nhhip-3c2/rfq.html" target="_blank" rel="noopener">RFQ</a>
+  <a href="https://www.txdot.gov/business/road-bridge-maintenance/alternative-delivery/nhhip-3c2/rid.html" target="_blank" rel="noopener">RIDs</a>
+  <a href="https://www.txdot.gov/business/road-bridge-maintenance/alternative-delivery/nhhip-3c2/pre-procurement.html" target="_blank" rel="noopener">Pre-procurement</a>
+</div>
+
+<p class="note">El doc y el dashboard viven en claude.ai: solo los ve quien tenga acceso compartido.</p>
+<footer>Actualizado el 6 de diciembre de 2026. Basado en documentos públicos de TxDOT (RID del 14-ago-2026). Los chequeos de bombas y ponds son de screening y no reemplazan los modelos H&amp;H del diseñador.</footer>
+</div>
+</body>
+</html>
