@@ -1,0 +1,58 @@
+test_hole,date,location,station_offset,expected,found,owner,condition,cover_ft,top_elev_ft,soil
+510,8/15/2018,AOW 1.4D,STA 1150+99±/ Offset 4'± L of IH45 Baseline,"2"" Steel Gas","2 ¾"" (O.D.) Wrapped Steel Gas",CenterPoint,Good,1.38,44.94,Pale Brown Clay
+511,8/27/2018,AOW 1.4D,STA 1150+93±/ Offset 13'± L of IH45 Baseline,"(1) 4"" Plastic Conduit Fiber","4 ½"" (O.D.) Plastic Conduit Fiber",CenturyLink,Good,5.90,40.14,Light Grey Clayey Loam
+512,8/25/2018,AOW 1.4D,STA 1150+61±/ Offset 14'± L of IH45 Baseline,"2"" Plastic Gas","4 ½"" (O.D.) Steel Gas",CenterPoint,Good,3.35,42.65,Dark Brown Clay
+513,8/14/2018,AOW 1.4D,STA 1150+59±/ Offset 29'± L of IH45 Baseline,"8"" Cast Iron Water","7"" (O.D.) Concrete / 8"" (O.D.) Cast Iron Water",City of Houston,,,,Pale Brown Clay
+514,8/14/2018,AOW 1.4D,STA 1150+50±/ Offset 28'± L of IH45 Baseline,Unknown Size/Type Fiber,"4 ½"" (O.D.) Plastic / 7"" (O.D.) Concrete Fiber",CenturyLink,,,,Pale Brown Clay
+515,8/14/2018,AOW 1.4D,STA 1150+50±/ Offset 22'± L of IH45 Baseline,"(2) 2"" Plastic Conduits Fiber","(2) 2"" (O.D.) Plastic Conduit Fiber",Comcast,Good,6.51,39.70,Pale Brown Clay
+516,8/29/2018,AOW 1.4D,STA 1147+77±/ Offset 89'± L of IH45 Baseline,"10"" Steel Gas","11 ¼"" (O.D.) Steel Gas",CenterPoint,Poor,4.80,39.06,Pale Brown Clay
+517,8/29/2018,AOW 1.4D,STA 1147+51±/ Offset 71'± L of IH45 Baseline,"(2) 1 ½"" Plastic Conduits Fiber","(2) 1 ½"" Plastic Conduits Fiber",Verizon,Good,3.49,39.93,Pale Brown Clay
+518,8/29/2018,AOW 1.4D,STA 1147+75±/ Offset 91'± L of IH45 Baseline,"8"" Cast Iron Water","9"" (O.D.) Cast Iron Water",City of Houston,Poor,4.20,39.52,Pale Brown Clay
+519,1/10/2019,AOW 1.4D,STA 1147+77±/ Offset 96' ± L of IH45 Baseline,Unknown Size/Type Fiber,"(1) 2"" (O.D.) Plastic Conduit Fiber",Comcast,Average,1.72,42.03,Clay
+520,1/10/2019,AOW 1.4D,STA 1147+42±/ Offset 79' ± L of IH45 Baseline,Unknown Size/Type Fiber,Expected Utility Not Found,Verizon,N,6.25,,Clay
+628,1/9/2019,AOW 2.1,STA 1107+18±/ Offset 328' ± L of IH45 Baseline,Unknown Size/Type Fiber,"(2) 4 ½"" (O.D.) Plastic Conduits Fiber",CenturyLink,Average,4.20,40.76,Clay
+629,1/9/2019,AOW 2.1,STA 1107+11±/ Offset 323' ± L of IH 45 Baseline,Unknown Size/Type Gas,"6 ¾"" (O.D.) Wrapped Steel Gas",CenterPoint,Average,4.20,40.24,Clay
+630,1/9/2019,AOW 2.1,STA 1106+99±/ Offset 322' ± L of IH 45 Baseline,"12"" Cast Iron Water","13"" (O.D.) Cast Iron Water",City of Houston,Average,4.30,41.54,Clay
+631,12/15/2018,AOW 2.1,STA 1118+45±/ Offset 517' ± L of 300A Baseline,"(1) 2"" Plastic Conduit Fiber","2 ½"" (O.D.) Plastic Conduit Fiber",MCI,Average,2.61,34.68,Clay
+632,1/9/2019,AOW 2.4,STA 1121+38±/ Offset 508' ± L of IH 45 Baseline,"(2) 4"" Plastic Conduits Fiber","(9) 1 ½"" (O.D.) Plastic Cables",MCI,Average,3.17,36.13,Clay
+633,1/14/2019,AOW 2.4,STA 1191+74±/ Offset 369' ± R of IH 45 Baseline,Plastic Conduits,"(5) 4 ½"" Plastic Conduits Fiber",Verizon,Average,6.07,30.94,Clay
+634,1/11/2019,AOW 2.4,STA 1120+68±/ Offset 399' ± L of IH 45 Baseline,"8"" Steel Gas","8 ¾"" (O.D.) Wrapped Steel Gas",CenterPoint,Average,4.79,33.66,Clay
+635,12/15/2018,AOW 2.4,STA 1123+44±/ Offset 265'± L of I-69 Baseline,"12"" Cast Iron Water",Expected Utility Not Found,City of Houston,N,7.12,,Clay
+641,1/8/2019,AOW 2.4,STA 1117+79±/ Offset 73' ± L of I-69 Baseline,"2"" Steel Gas","9"" (O.D.) Metallic Gas",CenterPoint,Average,5.69,33.06,Clay
+642,1/8/2019,AOW 2.4,STA 1117+95±/ Offset 58' ± L of I-69 Baseline,"2"" Steel Gas","2 ¾"" (O.D.) Wrapped Steel Gas",CenterPoint,Average,4.67,34.15,Clay
+643,1/4/2019,AOW 2.4,STA 1118+07±/ Offset 235' ± R of I-69 Baseline,"2"" Steel Gas","2 ¾"" (O.D.) Steel Gas",CenterPoint,Average,4.07,36.16,Clay
+644,1/4/2019,AOW 2.4,STA 1117+92±/ Offset 246' ± R of I-69 Baseline,"2"" Steel Gas","9"" (O.D.) Cast Iron Water",CenterPoint,Average,4.68,35.22,Clay
+645,1/9/2019,AOW 2.4,STA 1120+59±/ Offset 168' ± R of I-69 Baseline,"2"" Steel Gas","1 ½"" (O.D.) Metallic Gas",CenterPoint,Heavily,1.22,42.20,Clay
+646,1/8/2019,AOW 2.3,STA 1112+32±/ Offset 172' ± L of I-69 Baseline,Unknown,"6 ¾"" (O.D.) Wrapped Steel Unknown",Unknown,Average,4.87,29.09,Clay
+647,1/8/2019,AOW 2.3,STA 1111+32±/ Offset 9' ± R of I-69 Baseline,Unknown,"9 ½"" (O.D.) Metallic Unknown",Unknown,Heavily,1.69,29.08,Clay
+648,1/7/2019,AOW 2.3,STA 1109+95±/ Offset 17' ± L of I-69 Baseline,Unknown,"5 ½"" (O.D.) Metallic Unknown",Unknown,Average,3.13,31.12,Clay
+649,1/7/2019,AOW 2.3,STA 1110+07±/ Offset 3' ± L of I-69 Baseline,Unknown,"7"" (O.D.) Cast Iron Unknown",Unknown,Average,1.85,31.75,Clay
+650,1/7/2019,AOW 2.3,STA 1109+01±/ Offset 9' ± R of I-69 Baseline,Unknown,"4 ¾"" (O.D.) Metallic Unknown",Unknown,Average,2.41,32.46,Clay
+651,1/8/2019,AOW 2.3,STA 1110+51±/ Offset 130' ± R of I-69 Baseline,Unknown,"2"" (O.D.) Coated Metallic Unknown",Unknown,Average,2.37,27.45,Clay
+652,1/8/2019,AOW 2.3,STA 1110+93±/ Offset 170' ± R of I-69 Baseline,Unknown,"7"" (O.D.) Cast Iron Unknown",Unknown,Average,3.05,28.81,Clay
+654,1/7/2019,AOW 2.3,STA 1107+88±/ Offset 131 ± R of I-69 Baseline,Unknown,"6"" (O.D.) Metallic Unknown",Unknown,Average,3.82,31.58,Clay
+655,1/7/2019,AOW 2.3,STA 1107+16±/ Offset 163' ± R of I-69 Baseline,Unknown,RailRoad Track Abandoned,Unknown,N,2.10,33.41,Clay
+676,1/21/2019,AOW 2.6,STA 1097+43±/ Offset 1042' ± L of I-45 Baseline,Unknown Size/Type Duct Electric,"2.0' x 1.8' RPC Duct Electric / 4"" (O.D.) Steel Unknown",CenterPoint,Average,7.05,1,Clay
+678,1/15/2019,AOW 2.2,STA 1155+17±/ Offset 200' ± R of I-69 Baseline,Unknown Size/Type CATV,"1 ¾"" (O.D.) Conduit CATV",Comcast,Average,3.52,39.68,Clay
+679,1/15/2019,AOW 2.2,STA 1152+05±/ Offset 118' ± L of I-69 Baseline,Unknown Size/Type CATV,"1 ¾"" (O.D.) Conduit CATV",Comcast,Average,3.31,40.61,Clay
+680,1/15/2019,AOW 2.2,STA 1151+66±/ Offset 217' ± R of I-69 Baseline,"12"" Ductile Iron Water","4 ½"" (O.D.) Metallic Water",City of Houston,Average,2.29,40.36,Clay
+682,1/22/2019,AOW 2.2,STA 1143+39±/ Offset 199' ± R of I-69 Baseline,Unknown Size and Type Water (AATUR),Expected Utility Not Found,City of Houston,N,8.50,,Clay
+683,1/17/2019,AOW 2.2,STA 1142+83±/ Offset 199' ± L of I-69 Baseline,Unknown Size and Type Water (AATUR),Expected Utility Not Found,City of Houston,N,9.50,,Clay
+684,12/28/2018,AOW 2.2,STA 1140+37±/ Offset 205' ± R of I-69 Baseline,"4"" Steel Gas","4 ½"" (O.D.) Coated Steel Gas",CenterPoint,Average,9.36,33.88,Clay
+685,12/27/2018,AOW 2.2,STA 1140+38±/ Offset 203'± R of I-69 Baseline,"2"" Plastic Conduit Telcom","(1) 4 ½"" (O.D.) Plastic Conduit Telcom",AT&T,Average,8.19,35.09,Clay
+686,1/17/2019,AOW 2.2,STA 1140+28±/ Offset 205' ± R of DCDTNN300_A Baseline,Unknown,"4 ¾"" (O.D.) Steel Unknown",Unknown,Average,4.10,39.19,Clay
+687,12/29/2018,AOW 2.2,STA 1140+24±/ Offset 204' ± R of I-69 Baseline,Concrete Electric Duct,1.3' x 1.5' RPC Duct Electric,CenterPoint,Average,7.47,35.93,Clay
+688,1/9/2019,AOW 2.2,STA 1140+28±/ Offset 209' ± L of I-69 Baseline,Unknown Size/Type Fiber,"4 ¾"" (O.D.) Plastic Conduit",Phonoscope,Average,7.19,37.75,Clay
+689,1/13/2019,AOW 2.2,STA 1140+16±/ Offset 210' ± L of I-69 Baseline,"4"" Steel Gas","4"" Steel Gas",CenterPoint,Average,10.79,33.86,Clay
+690,1/16/2019,AOW 2.2,STA 1139+95±/ Offset 205' ± L of I-69 Baseline,Unknown,Expected Utility Not Found,Unknown,N,9.30,,Clay
+691,1/14/2019,AOW 2.2,STA 1139+82±/ Offset 208'± L of I-69 Baseline,1 ½' x 1 ½' Concrete E-Duct,Expected Utility Not Found,CenterPoint,N,7.5,,Clay
+692,1/23/2019,AOW 2.2,STA 1137+24±/ Offset 256' ± R of I-69 Baseline,"2"" Steel Gas","2 ¾"" (O.D.) Wrapped Steel Gas",CenterPoint,Average,2.74,41.23,Clay
+693,1/17/2019,AOW 2.2,STA 1135+70±/ Offset 319' ± L of I-69 Baseline,"12"" Steel Gas","12"" (O.D.) Steel Gas",CenterPoint,Average,3.88,38.33,Clay
+694,1/24/2019,AOW 2.5,STA 1137+24±/ Offset 149' ± L of I-10 Baseline,"8"" Cast Iron Water","8"" (O.D.) Cast Iron Water",City of Houston,Average,2.65,39.94,Clay
+695,1/25/2019,AOW 2.5,STA 1137+4±/ Offset 112'± R of I-10 Baseline,"8"" Cast Iron Water","9"" (O.D.) Cast Iron Water",City of Houston,Average,5.73,38.27,Brown Loam
+696,1/25/2019,AOW 2.5,STA 1137+00±/ Offset 150' ± L of I-10 Baseline,Unknown,"2 ¾"" (O.D.) Metallic Pipe",Unknown,Average,2.72,39.70,Clay
+697,1/21/2019,AOW 2.5,STA 1142+24±/ Offset 54' ± R of I-10 Baseline,"(3) 1 ½"" Plastic Conduits","(3) 1 ½"" Plastic Conduits",Crown Castle,Average,10.72,31.54,Clay
+699,1/23/2019,AOW 2.5,STA 1143+22±/ Offset 77' ± R of I-10 Baseline,"12"" Steel w/Casing Water","9"" (O.D.) Cast Iron Water",City of Houston,Average,3.50,38.49,Clay
+701,1/24/2019,AOW 2.5,STA 1145+30±/ Offset 101' ± R of I-10 Baseline,"4"" Steel Gas","4 ¾"" Wrapped Steel Gas",CenterPoint,Average,5.90,35.88,Clay
+1033,1/5/2019,AOW 2.3,STA 1117+95±/ Offset 241' ± R of I-69 Baseline,Unknown Size/Type Gas,"9"" (O.D.) Metallic Gas",CenterPoint,Average,2.71,37.14,Clay
+1034,1/9/2019,AOW 1.7E,STA 1121+60±/ Offset 518' ± L of I-69 Baseline,"(2) 4"" Plastic Conduits Fiber","(2) 4 ½"" (O.D.) Plastic Conduits Fiber",Verizon,Average,2.44,38.01,Clay

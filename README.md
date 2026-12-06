@@ -17,3 +17,13 @@ Working repo for analyzing TxDOT's North Houston Highway Improvement Project (NH
 
 Raw RID files (~16 GB) and extracted text (~800 MB) are not committed; rerun the scripts to rebuild them.
 OCR text from 1950s–60s scans is rough — treat titles as pointers.
+
+## Tools
+| Tool | Use |
+| --- | --- |
+| `tools/search/` — full-text search over every RID and procurement doc | `python tools/search/search.py "pump station firm capacity"` (unpacks `data/rid.db.gz` on first run). Filters: `--pkg`, `--doc`, `--kind`, `--csv`. Web UI: `python tools/search/serve.py` → http://localhost:8765. Rebuild with `build_index.py`. |
+| `tools/monitor/` — TxDOT page and Box change monitor | `python tools/monitor/monitor.py` (add `--dry-run` to test). Writes `state.json` and `CHANGELOG.md`; exit code 10 = something changed. A daily scheduled task runs it and pushes the result. |
+| `tools/map/` — interactive map of the KMZ schematics | Live: https://claude.ai/artifact/BA6VU4rEg9EbzwXVLeAJFT. Local: `cd tools/map/web && python -m http.server` then open http://localhost:8000. Layers rebuilt by `kmz_to_layers.py` from the RID KMZs. |
+| `tools/ponds/` — Segment 3 detention pond balance | `Balance_Ponds_Seg3.xlsx` (edit Supuestos: Pond A scenario 450/350/229 ac-ft, Atlas 14 factor). Rebuild with `build_pond_balance.py`. |
+| `tools/pump/pump_check.py` — I-10 pump station screening check | `python tools/pump/pump_check.py --p100 17.0` compares firm capacity against Q100 × 1.25 scaled from the 2018 study (523 cfs at 16.2 in), with pumps-out scenarios. Verify the Atlas 14 depth at NOAA PFDS; screening only, not a routed model. |
+| `tools/utilities/parse_ucm.py` — utility conflict matrix to CSV | Produces `data/ucm_2026-02-13.csv` (624 utilities) and `data/sue_qla_test_holes.csv` (57 QL-A holes). Dashboard: https://claude.ai/artifact/1NDTu6qaXW5Rq6sxr8rNs3 |
