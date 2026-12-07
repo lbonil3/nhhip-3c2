@@ -1,0 +1,273 @@
+corridor,from_ft,to_ft,lon_from,lat_from,lon_to,lat_to,in_3c2,status,located_plan_sheets,drainage_sheets,sets_with_located_sheets,sets_by_extent
+US59,0,500,-95.389948,29.731795,-95.388378,29.731873,no,sin as-built,0,0,,
+US59,500,1000,-95.388378,29.731873,-95.386811,29.732019,no,sin as-built,0,0,,
+US59,1000,1500,-95.386811,29.732019,-95.385237,29.732048,no,sin as-built,0,0,,
+US59,1500,2000,-95.385237,29.732048,-95.383670,29.732155,no,sin as-built,0,0,,
+US59,2000,2500,-95.383670,29.732155,-95.382106,29.732325,no,sin as-built,0,0,,
+US59,2500,3000,-95.382106,29.732325,-95.380537,29.732443,no,sin as-built,0,0,,
+US59,3000,3500,-95.380537,29.732443,-95.378966,29.732547,no,sin as-built,0,0,,
+US59,3500,4000,-95.378966,29.732547,-95.377395,29.732656,no,sin as-built,0,0,,
+US59,4000,4500,-95.377395,29.732656,-95.375830,29.732811,no,sin as-built,0,0,,
+US59,4500,5000,-95.375830,29.732811,-95.374261,29.732929,no,sin as-built,0,0,,
+US59,5000,5500,-95.374261,29.732929,-95.372700,29.733105,no,sin as-built,0,0,,
+US59,5500,6000,-95.372700,29.733105,-95.371216,29.733546,no,sin as-built,0,0,,
+US59,6000,6500,-95.371216,29.733546,-95.369994,29.734397,no,sin as-built,0,0,,
+US59,6500,7000,-95.369994,29.734397,-95.369044,29.735491,no,sin as-built,0,0,,
+US59,7000,7500,-95.369044,29.735491,-95.368205,29.736655,no,sin as-built,0,0,,
+US59,7500,8000,-95.368205,29.736655,-95.367365,29.737818,no,sin as-built,0,0,,
+US59,8000,8500,-95.367365,29.737818,-95.366508,29.738971,no,sin as-built,0,0,,
+US59,8500,9000,-95.366508,29.738971,-95.365580,29.740083,no,sin as-built,0,0,,
+US59,9000,9500,-95.365580,29.740083,-95.364724,29.741237,no,sin as-built,0,0,,
+US59,9500,10000,-95.364724,29.741237,-95.363863,29.742388,no,sin as-built,0,0,,
+US59,10000,10500,-95.363863,29.742388,-95.363052,29.743566,no,sin as-built,0,0,,
+US59,10500,11000,-95.363052,29.743566,-95.362298,29.744773,no,sin as-built,0,0,,
+US59,11000,11500,-95.362298,29.744773,-95.361430,29.745917,no,con hojas ubicadas,2,0,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-118-lyons-to-collingsworth,
+US59,11500,12000,-95.361430,29.745917,-95.360496,29.747024,no,con hojas ubicadas,1,0,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin,
+US59,12000,12500,-95.360496,29.747024,-95.359561,29.748131,no,con hojas ubicadas,2,1,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou,us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,12500,13000,-95.359561,29.748131,-95.358632,29.749242,no,con hojas ubicadas,6,3,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou,us-59-csj-0177-11-030-chartres-st-elevated-clay-to-texas | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,13000,13500,-95.358632,29.749242,-95.357706,29.750353,no,con hojas ubicadas,18,9,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-119-franklin-to-jensen | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou,us-59-csj-0177-11-030-chartres-st-elevated-clay-to-texas | us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,13500,14000,-95.357706,29.750353,-95.356770,29.751460,no,con hojas ubicadas,26,8,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-030-chartres-st-elevated-clay-to-texas | us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,14000,14500,-95.356770,29.751460,-95.355851,29.752577,sí,con hojas ubicadas,31,10,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-030-chartres-st-elevated-clay-to-texas | us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,14500,15000,-95.355851,29.752577,-95.354950,29.753705,sí,con hojas ubicadas,31,8,us-59-csj-0177-11-030-chartres-st-elevated-clay-to-texas | us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-119-franklin-to-jensen | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou,us-59-csj-0177-11-030-chartres-st-elevated-clay-to-texas | us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,15000,15500,-95.354950,29.753705,-95.354060,29.754840,sí,con hojas ubicadas,16,2,us-59-csj-0177-11-030-chartres-st-elevated-clay-to-texas | us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-119-franklin-to-jensen | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou,us-59-csj-0177-11-030-chartres-st-elevated-clay-to-texas | us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,15500,16000,-95.354060,29.754840,-95.353170,29.755974,sí,con hojas ubicadas,6,0,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-030-chartres-st-elevated-clay-to-texas | us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,16000,16500,-95.353170,29.755974,-95.352279,29.757108,sí,con hojas ubicadas,4,0,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,16500,17000,-95.352279,29.757108,-95.351382,29.758239,sí,con hojas ubicadas,13,5,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,17000,17500,-95.351382,29.758239,-95.350606,29.759426,sí,con hojas ubicadas,14,8,us-59-csj-0177-11-085-chartres-st-elevated-polk-to-franklin | us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,17500,18000,-95.350606,29.759426,-95.350102,29.760728,sí,con hojas ubicadas,13,3,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,18000,18500,-95.350102,29.760728,-95.349844,29.762085,sí,con hojas ubicadas,14,0,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,18500,19000,-95.349844,29.762085,-95.349552,29.763435,sí,con hojas ubicadas,10,0,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou
+US59,19000,19500,-95.349552,29.763435,-95.348926,29.764692,sí,con hojas ubicadas,7,1,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen | us-59-csj-0177-11-24-storm-sewer-bell-st-to-buffalobayou,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen
+US59,19500,20000,-95.348926,29.764692,-95.347989,29.765794,sí,con hojas ubicadas,16,3,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen
+US59,20000,20500,-95.347989,29.765794,-95.346761,29.766647,sí,con hojas ubicadas,15,2,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen
+US59,20500,21000,-95.346761,29.766647,-95.345339,29.767235,sí,con hojas ubicadas,22,2,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen
+US59,21000,21500,-95.345339,29.767235,-95.343869,29.767727,sí,con hojas ubicadas,23,4,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen
+US59,21500,22000,-95.343869,29.767727,-95.342424,29.768276,sí,con hojas ubicadas,18,3,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-119-franklin-to-jensen
+US59,22000,22500,-95.342424,29.768276,-95.341202,29.769118,sí,con hojas ubicadas,13,1,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons
+US59,22500,23000,-95.341202,29.769118,-95.340433,29.770307,sí,con hojas ubicadas,9,1,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons
+US59,23000,23500,-95.340433,29.770307,-95.340185,29.771662,sí,con hojas ubicadas,8,0,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-119-franklin-to-jensen,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons
+US59,23500,24000,-95.340185,29.771662,-95.340115,29.773035,sí,con hojas ubicadas,4,0,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons
+US59,24000,24500,-95.340115,29.773035,-95.340041,29.774409,sí,con hojas ubicadas,8,0,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons
+US59,24500,25000,-95.340041,29.774409,-95.339962,29.775782,sí,con hojas ubicadas,6,0,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-091-mainlanes-reconstr-from-franklin-to-lyons | us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-133-lyons-to-josephine-sound-walls
+US59,25000,25500,-95.339962,29.775782,-95.339900,29.777156,sí,con hojas ubicadas,13,0,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-133-lyons-to-josephine-sound-walls
+US59,25500,26000,-95.339900,29.777156,-95.339832,29.778529,sí,con hojas ubicadas,17,0,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-133-lyons-to-josephine-sound-walls
+US59,26000,26500,-95.339832,29.778529,-95.339740,29.779902,sí,con hojas ubicadas,9,0,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-133-lyons-to-josephine-sound-walls
+US59,26500,27000,-95.339740,29.779902,-95.339687,29.781276,no,con hojas ubicadas,7,0,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-133-lyons-to-josephine-sound-walls
+US59,27000,27500,-95.339687,29.781276,-95.339646,29.782650,no,con hojas ubicadas,3,0,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-133-lyons-to-josephine-sound-walls
+US59,27500,28000,-95.339646,29.782650,-95.339622,29.784025,no,con hojas ubicadas,2,0,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-133-lyons-to-josephine-sound-walls
+US59,28000,28500,-95.339622,29.784025,-95.339659,29.785399,no,con hojas ubicadas,7,0,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-133-lyons-to-josephine-sound-walls
+US59,28500,29000,-95.339659,29.785399,-95.339679,29.786774,no,con hojas ubicadas,12,1,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-133-lyons-to-josephine-sound-walls
+US59,29000,29500,-95.339679,29.786774,-95.339655,29.788149,no,con hojas ubicadas,13,1,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-133-lyons-to-josephine-sound-walls
+US59,29500,30000,-95.339655,29.788149,-95.339601,29.789523,no,con hojas ubicadas,12,2,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth | us-59-csj-0177-11-133-lyons-to-josephine-sound-walls
+US59,30000,30500,-95.339601,29.789523,-95.339531,29.790897,no,con hojas ubicadas,18,3,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth
+US59,30500,31000,-95.339531,29.790897,-95.339510,29.792272,no,con hojas ubicadas,16,3,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth
+US59,31000,31500,-95.339510,29.792272,-95.339521,29.793646,no,con hojas ubicadas,10,1,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth
+US59,31500,32000,-95.339521,29.793646,-95.339550,29.795021,no,con hojas ubicadas,10,0,us-59-csj-0177-11-118-lyons-to-collingsworth,us-59-csj-0177-11-118-lyons-to-collingsworth
+US59,32000,32500,-95.339550,29.795021,-95.339573,29.796396,no,con hojas ubicadas,3,0,us-59-csj-0177-11-118-lyons-to-collingsworth,
+US59,32500,33000,-95.339573,29.796396,-95.339597,29.797770,no,con hojas ubicadas,1,0,us-59-csj-0177-11-118-lyons-to-collingsworth,
+US59,33000,33500,-95.339597,29.797770,-95.339614,29.799145,no,con hojas ubicadas,1,0,us-59-csj-0177-11-118-lyons-to-collingsworth,
+US59,33500,34000,-95.339614,29.799145,-95.339650,29.800520,no,sin as-built,0,0,,
+US59,34000,34500,-95.339650,29.800520,-95.339672,29.801893,no,sin as-built,0,0,,
+US59,34500,35000,-95.339672,29.801893,-95.339398,29.803244,no,sin as-built,0,0,,
+US59,35000,35500,-95.339398,29.803244,-95.338871,29.804537,no,sin as-built,0,0,,
+US59,35500,36000,-95.338871,29.804537,-95.338053,29.805711,no,sin as-built,0,0,,
+US59,36000,36500,-95.338053,29.805711,-95.337133,29.806828,no,sin as-built,0,0,,
+US59,36500,37000,-95.337133,29.806828,-95.336225,29.807951,no,sin as-built,0,0,,
+US59,37000,37500,-95.336225,29.807951,-95.335483,29.809162,no,sin as-built,0,0,,
+US59,37500,38000,-95.335483,29.809162,-95.335094,29.810490,no,sin as-built,0,0,,
+US59,38000,38500,-95.335094,29.810490,-95.335002,29.811861,no,sin as-built,0,0,,
+US59,38500,39000,-95.335002,29.811861,-95.335026,29.813235,no,sin as-built,0,0,,
+US59,39000,39500,-95.335026,29.813235,-95.335011,29.814610,no,sin as-built,0,0,,
+US59,39500,40000,-95.335011,29.814610,-95.335029,29.815985,no,sin as-built,0,0,,
+US59,40000,40500,-95.335029,29.815985,-95.335015,29.817360,no,sin as-built,0,0,,
+US59,40500,41000,-95.335015,29.817360,-95.335025,29.818735,no,sin as-built,0,0,,
+US59,41000,41500,-95.335025,29.818735,-95.335044,29.820110,no,sin as-built,0,0,,
+US59,41500,42000,-95.335044,29.820110,-95.335046,29.821484,no,sin as-built,0,0,,
+US59,42000,42500,-95.335046,29.821484,-95.335068,29.822859,no,sin as-built,0,0,,
+US59,42500,43000,-95.335068,29.822859,-95.335120,29.824233,no,sin as-built,0,0,,
+US59,43000,43500,-95.335120,29.824233,-95.335176,29.825607,no,sin as-built,0,0,,
+US59,43500,44000,-95.335176,29.825607,-95.335221,29.826981,no,sin as-built,0,0,,
+US59,44000,44500,-95.335221,29.826981,-95.335139,29.828354,no,sin as-built,0,0,,
+US59,44500,44981,-95.335139,29.828354,-95.334934,29.829663,no,sin as-built,0,0,,
+I10,0,500,-95.409605,29.777656,-95.408031,29.777592,no,sin as-built,0,0,,
+I10,500,1000,-95.408031,29.777592,-95.406469,29.777414,no,sin as-built,0,0,,
+I10,1000,1500,-95.406469,29.777414,-95.404925,29.777136,no,sin as-built,0,0,,
+I10,1500,2000,-95.404925,29.777136,-95.403378,29.776875,no,sin as-built,0,0,,
+I10,2000,2500,-95.403378,29.776875,-95.401816,29.776692,no,sin as-built,0,0,,
+I10,2500,3000,-95.401816,29.776692,-95.400243,29.776609,no,sin as-built,0,0,,
+I10,3000,3500,-95.400243,29.776609,-95.398668,29.776606,no,sin as-built,0,0,,
+I10,3500,4000,-95.398668,29.776606,-95.397095,29.776685,no,sin as-built,0,0,,
+I10,4000,4500,-95.397095,29.776685,-95.395519,29.776725,no,sin as-built,0,0,,
+I10,4500,5000,-95.395519,29.776725,-95.393943,29.776761,no,sin as-built,0,0,,
+I10,5000,5500,-95.393943,29.776761,-95.392368,29.776798,no,sin as-built,0,0,,
+I10,5500,6000,-95.392368,29.776798,-95.390792,29.776834,no,sin as-built,0,0,,
+I10,6000,6500,-95.390792,29.776834,-95.389216,29.776858,no,sin as-built,0,0,,
+I10,6500,7000,-95.389216,29.776858,-95.387640,29.776879,no,sin as-built,0,0,,
+I10,7000,7500,-95.387640,29.776879,-95.386066,29.776940,no,sin as-built,0,0,,
+I10,7500,8000,-95.386066,29.776940,-95.384505,29.777124,no,sin as-built,0,0,,
+I10,8000,8500,-95.384505,29.777124,-95.382971,29.777437,no,sin as-built,0,0,,
+I10,8500,9000,-95.382971,29.777437,-95.381463,29.777833,no,sin as-built,0,0,,
+I10,9000,9500,-95.381463,29.777833,-95.380000,29.778343,no,sin as-built,0,0,,
+I10,9500,10000,-95.380000,29.778343,-95.378538,29.778853,no,sin as-built,0,0,,
+I10,10000,10500,-95.378538,29.778853,-95.377008,29.779174,no,sin as-built,0,0,,
+I10,10500,11000,-95.377008,29.779174,-95.375436,29.779165,no,sin as-built,0,0,,
+I10,11000,11500,-95.375436,29.779165,-95.373908,29.778835,no,sin as-built,0,0,,
+I10,11500,12000,-95.373908,29.778835,-95.372434,29.778350,no,sin as-built,0,0,,
+I10,12000,12500,-95.372434,29.778350,-95.370957,29.777878,no,sin as-built,0,0,,
+I10,12500,13000,-95.370957,29.777878,-95.369594,29.777201,no,sin as-built,0,0,,
+I10,13000,13500,-95.369594,29.777201,-95.368531,29.776197,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,13500,14000,-95.368531,29.776197,-95.367764,29.774996,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,14000,14500,-95.367764,29.774996,-95.366994,29.773797,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,14500,15000,-95.366994,29.773797,-95.366308,29.772561,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,15000,15500,-95.366308,29.772561,-95.365566,29.771348,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,15500,16000,-95.365566,29.771348,-95.364683,29.770220,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,16000,16500,-95.364683,29.770220,-95.363582,29.769240,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,16500,17000,-95.363582,29.769240,-95.362352,29.768381,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,17000,17500,-95.362352,29.768381,-95.361082,29.767573,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,17500,18000,-95.361082,29.767573,-95.359565,29.767262,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,18000,18500,-95.359565,29.767262,-95.358040,29.767572,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,18500,19000,-95.358040,29.767572,-95.356572,29.768073,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,19000,19500,-95.356572,29.768073,-95.355157,29.768674,no,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-079-sanjacinto-to-us59 | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,19500,20000,-95.355157,29.768674,-95.353746,29.769286,sí,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-079-sanjacinto-to-us59 | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,20000,20500,-95.353746,29.769286,-95.352345,29.769915,sí,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-079-sanjacinto-to-us59 | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,20500,21000,-95.352345,29.769915,-95.350799,29.770137,sí,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-079-sanjacinto-to-us59 | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,21000,21500,-95.350799,29.770137,-95.349223,29.770164,sí,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-079-sanjacinto-to-us59 | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,21500,22000,-95.349223,29.770164,-95.347649,29.770151,sí,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-079-sanjacinto-to-us59 | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,22000,22500,-95.347649,29.770151,-95.346091,29.769947,sí,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-079-sanjacinto-to-us59 | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,22500,23000,-95.346091,29.769947,-95.344528,29.769809,sí,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-079-sanjacinto-to-us59 | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2)
+I10,23000,23500,-95.344528,29.769809,-95.342952,29.769798,sí,solo extensión del juego,0,0,,i-10-csj-0271-07-095-i-45-to-jensen | i-10-csj-0508-01-079-sanjacinto-to-us59 | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2) | i-10-csj-508-01-027-jensen-to-gregg
+I10,23500,24000,-95.342952,29.769798,-95.341385,29.769687,sí,solo extensión del juego,0,0,,i-10-csj-0508-01-079-sanjacinto-to-us59 | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2) | i-10-csj-508-01-027-jensen-to-gregg
+I10,24000,24500,-95.341385,29.769687,-95.339898,29.769246,sí,solo extensión del juego,0,0,,i-10-csj-0508-01-079-sanjacinto-to-us59 | i-10-csj-0508-01-329-i-45-to-us59(1of2) | i-10-csj-0508-01-329-i-45-to-us59(2of2) | i-10-csj-508-01-027-jensen-to-gregg
+I10,24500,25000,-95.339898,29.769246,-95.338343,29.769071,sí,solo extensión del juego,0,0,,i-10-csj-508-01-027-jensen-to-gregg
+I10,25000,25500,-95.338343,29.769071,-95.336770,29.769162,sí,solo extensión del juego,0,0,,i-10-csj-508-01-027-jensen-to-gregg
+I10,25500,26000,-95.336770,29.769162,-95.335258,29.769493,sí,solo extensión del juego,0,0,,i-10-csj-0508-01-057-gregg-to-hahlo-st | i-10-csj-508-01-027-jensen-to-gregg
+I10,26000,26500,-95.335258,29.769493,-95.333839,29.770091,sí,con hojas ubicadas,1,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,26500,27000,-95.333839,29.770091,-95.332397,29.770647,sí,con hojas ubicadas,1,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,27000,27500,-95.332397,29.770647,-95.330954,29.771200,sí,solo extensión del juego,0,0,,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,27500,28000,-95.330954,29.771200,-95.329512,29.771753,sí,con hojas ubicadas,1,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,28000,28500,-95.329512,29.771753,-95.328065,29.772298,sí,con hojas ubicadas,2,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,28500,29000,-95.328065,29.772298,-95.326612,29.772830,sí,con hojas ubicadas,2,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,29000,29500,-95.326612,29.772830,-95.325173,29.773390,sí,con hojas ubicadas,3,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,29500,30000,-95.325173,29.773390,-95.323717,29.773916,sí,con hojas ubicadas,2,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,30000,30500,-95.323717,29.773916,-95.322200,29.774270,sí,con hojas ubicadas,3,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,30500,31000,-95.322200,29.774270,-95.320632,29.774398,sí,con hojas ubicadas,1,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,31000,31500,-95.320632,29.774398,-95.319056,29.774412,sí,con hojas ubicadas,1,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,31500,32000,-95.319056,29.774412,-95.317480,29.774415,no,solo extensión del juego,0,0,,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,32000,32500,-95.317480,29.774415,-95.315904,29.774418,no,solo extensión del juego,0,0,,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,32500,33000,-95.315904,29.774418,-95.314328,29.774420,no,solo extensión del juego,0,0,,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,33000,33500,-95.314328,29.774420,-95.312752,29.774421,no,con hojas ubicadas,1,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,33500,34000,-95.312752,29.774421,-95.311176,29.774407,no,con hojas ubicadas,1,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,34000,34500,-95.311176,29.774407,-95.309600,29.774388,no,con hojas ubicadas,1,0,i-10-csj-0508-01-057-gregg-to-hahlo-st,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,34500,35000,-95.309600,29.774388,-95.308024,29.774367,no,solo extensión del juego,0,0,,i-10-csj-0508-01-057-gregg-to-hahlo-st
+I10,35000,35500,-95.308024,29.774367,-95.306448,29.774346,no,sin as-built,0,0,,
+I10,35500,36000,-95.306448,29.774346,-95.304872,29.774343,no,sin as-built,0,0,,
+I10,36000,36500,-95.304872,29.774343,-95.303296,29.774340,no,sin as-built,0,0,,
+I10,36500,37000,-95.303296,29.774340,-95.301722,29.774388,no,sin as-built,0,0,,
+I10,37000,37500,-95.301722,29.774388,-95.300178,29.774641,no,sin as-built,0,0,,
+I10,37500,38000,-95.300178,29.774641,-95.298700,29.775115,no,sin as-built,0,0,,
+I10,38000,38500,-95.298700,29.775115,-95.297270,29.775693,no,sin as-built,0,0,,
+I10,38500,39000,-95.297270,29.775693,-95.295845,29.776281,no,sin as-built,0,0,,
+I10,39000,39500,-95.295845,29.776281,-95.294419,29.776867,no,sin as-built,0,0,,
+I10,39500,40000,-95.294419,29.776867,-95.292994,29.777452,no,sin as-built,0,0,,
+I10,40000,40500,-95.292994,29.777452,-95.291486,29.777844,no,sin as-built,0,0,,
+I10,40500,41000,-95.291486,29.777844,-95.289927,29.778031,no,sin as-built,0,0,,
+I10,41000,41500,-95.289927,29.778031,-95.288351,29.778052,no,sin as-built,0,0,,
+I10,41500,41713,-95.288351,29.778052,-95.287682,29.778078,no,sin as-built,0,0,,
+I45,0,500,-95.350323,29.737322,-95.351597,29.738131,no,sin as-built,0,0,,
+I45,500,1000,-95.351597,29.738131,-95.352861,29.738951,no,sin as-built,0,0,,
+I45,1000,1500,-95.352861,29.738951,-95.354126,29.739771,no,sin as-built,0,0,,
+I45,1500,2000,-95.354126,29.739771,-95.355391,29.740592,no,sin as-built,0,0,,
+I45,2000,2500,-95.355391,29.740592,-95.356655,29.741412,no,sin as-built,0,0,,
+I45,2500,3000,-95.356655,29.741412,-95.357920,29.742231,no,sin as-built,0,0,,
+I45,3000,3500,-95.357920,29.742231,-95.359239,29.742981,no,sin as-built,0,0,,
+I45,3500,4000,-95.359239,29.742981,-95.360687,29.743520,no,sin as-built,0,0,,
+I45,4000,4500,-95.360687,29.743520,-95.362144,29.744043,no,sin as-built,0,0,,
+I45,4500,5000,-95.362144,29.744043,-95.363523,29.744705,no,sin as-built,0,0,,
+I45,5000,5500,-95.363523,29.744705,-95.364838,29.745462,no,sin as-built,0,0,,
+I45,5500,6000,-95.364838,29.745462,-95.366121,29.746261,no,sin as-built,0,0,,
+I45,6000,6500,-95.366121,29.746261,-95.367410,29.747051,no,sin as-built,0,0,,
+I45,6500,7000,-95.367410,29.747051,-95.368705,29.747834,no,sin as-built,0,0,,
+I45,7000,7500,-95.368705,29.747834,-95.370009,29.748606,no,sin as-built,0,0,,
+I45,7500,8000,-95.370009,29.748606,-95.371320,29.749368,no,sin as-built,0,0,,
+I45,8000,8500,-95.371320,29.749368,-95.372625,29.750139,no,sin as-built,0,0,,
+I45,8500,9000,-95.372625,29.750139,-95.373765,29.751078,no,sin as-built,0,0,,
+I45,9000,9500,-95.373765,29.751078,-95.374499,29.752285,no,sin as-built,0,0,,
+I45,9500,10000,-95.374499,29.752285,-95.374738,29.753639,no,sin as-built,0,0,,
+I45,10000,10500,-95.374738,29.753639,-95.374753,29.755014,no,sin as-built,0,0,,
+I45,10500,11000,-95.374753,29.755014,-95.374768,29.756389,no,sin as-built,0,0,,
+I45,11000,11500,-95.374768,29.756389,-95.374769,29.757764,no,sin as-built,0,0,,
+I45,11500,12000,-95.374769,29.757764,-95.374661,29.759135,no,sin as-built,0,0,,
+I45,12000,12500,-95.374661,29.759135,-95.374405,29.760484,no,sin as-built,0,0,,
+I45,12500,13000,-95.374405,29.760484,-95.373578,29.761641,no,sin as-built,0,0,,
+I45,13000,13500,-95.373578,29.761641,-95.372342,29.762488,no,sin as-built,0,0,,
+I45,13500,14000,-95.372342,29.762488,-95.370964,29.763154,no,sin as-built,0,0,,
+I45,14000,14500,-95.370964,29.763154,-95.369576,29.763802,no,sin as-built,0,0,,
+I45,14500,15000,-95.369576,29.763802,-95.368256,29.764550,no,sin as-built,0,0,,
+I45,15000,15500,-95.368256,29.764550,-95.367309,29.765636,no,sin as-built,0,0,,
+I45,15500,16000,-95.367309,29.765636,-95.366698,29.766902,no,sin as-built,0,0,,
+I45,16000,16500,-95.366698,29.766902,-95.366116,29.768180,no,sin as-built,0,0,,
+I45,16500,17000,-95.366116,29.768180,-95.365781,29.769517,no,sin as-built,0,0,,
+I45,17000,17500,-95.365781,29.769517,-95.365945,29.770876,no,sin as-built,0,0,,
+I45,17500,18000,-95.365945,29.770876,-95.366621,29.772114,no,sin as-built,0,0,,
+I45,18000,18500,-95.366621,29.772114,-95.367337,29.773337,no,sin as-built,0,0,,
+I45,18500,19000,-95.367337,29.773337,-95.368069,29.774553,no,sin as-built,0,0,,
+I45,19000,19500,-95.368069,29.774553,-95.368852,29.775746,no,sin as-built,0,0,,
+I45,19500,20000,-95.368852,29.775746,-95.369324,29.777052,no,sin as-built,0,0,,
+I45,20000,20500,-95.369324,29.777052,-95.369303,29.778420,no,sin as-built,0,0,,
+I45,20500,21000,-95.369303,29.778420,-95.368891,29.779745,no,sin as-built,0,0,,
+I45,21000,21500,-95.368891,29.779745,-95.368573,29.781088,no,sin as-built,0,0,,
+I45,21500,22000,-95.368573,29.781088,-95.368565,29.782461,no,sin as-built,0,0,,
+I45,22000,22500,-95.368565,29.782461,-95.368805,29.783818,no,sin as-built,0,0,,
+I45,22500,23000,-95.368805,29.783818,-95.369452,29.785067,no,sin as-built,0,0,,
+I45,23000,23500,-95.369452,29.785067,-95.370251,29.786252,no,sin as-built,0,0,,
+I45,23500,24000,-95.370251,29.786252,-95.371057,29.787434,no,sin as-built,0,0,,
+I45,24000,24500,-95.371057,29.787434,-95.371707,29.788680,no,sin as-built,0,0,,
+I45,24500,25000,-95.371707,29.788680,-95.371894,29.790041,no,sin as-built,0,0,,
+I45,25000,25500,-95.371894,29.790041,-95.371887,29.791414,no,sin as-built,0,0,,
+I45,25500,26000,-95.371887,29.791414,-95.371817,29.792788,no,sin as-built,0,0,,
+I45,26000,26500,-95.371817,29.792788,-95.371796,29.794162,no,sin as-built,0,0,,
+I45,26500,27000,-95.371796,29.794162,-95.371820,29.795537,no,sin as-built,0,0,,
+I45,27000,27500,-95.371820,29.795537,-95.371845,29.796912,no,sin as-built,0,0,,
+I45,27500,28000,-95.371845,29.796912,-95.371881,29.798287,no,sin as-built,0,0,,
+I45,28000,28500,-95.371881,29.798287,-95.371919,29.799661,no,sin as-built,0,0,,
+I45,28500,28579,-95.371919,29.799661,-95.371925,29.799878,no,sin as-built,0,0,,
+ELYSIAN,0,500,-95.355239,29.761174,-95.353779,29.761644,no,con hojas ubicadas,8,2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,500,1000,-95.353779,29.761644,-95.352456,29.762372,no,con hojas ubicadas,14,4,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,1000,1500,-95.352456,29.762372,-95.351373,29.763360,sí,con hojas ubicadas,12,1,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,1500,2000,-95.351373,29.763360,-95.350931,29.764670,sí,con hojas ubicadas,10,3,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,2000,2500,-95.350931,29.764670,-95.350726,29.766033,no,con hojas ubicadas,12,3,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,2500,3000,-95.350726,29.766033,-95.350532,29.767398,no,con hojas ubicadas,11,3,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,3000,3500,-95.350532,29.767398,-95.350419,29.768768,no,con hojas ubicadas,7,1,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,3500,4000,-95.350419,29.768768,-95.350442,29.770143,sí,con hojas ubicadas,7,1,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,4000,4500,-95.350442,29.770143,-95.350472,29.771518,sí,con hojas ubicadas,6,2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,4500,5000,-95.350472,29.771518,-95.350478,29.772893,no,con hojas ubicadas,7,2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,5000,5500,-95.350478,29.772893,-95.350493,29.774268,no,con hojas ubicadas,8,1,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,5500,6000,-95.350493,29.774268,-95.350516,29.775643,no,con hojas ubicadas,7,2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2
+ELYSIAN,6000,6500,-95.350516,29.775643,-95.350506,29.777015,no,con hojas ubicadas,3,1,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2 | elysian-csj-0508-01-276-commerce-st-to-brooks-vol-2-of-2,
+ELYSIAN,6500,7000,-95.350506,29.777015,-95.350543,29.778389,no,con hojas ubicadas,1,0,elysian-csj-0508-01-276-commerce-st-to-brooks-vol-1-of-2,
+ELYSIAN,7000,7500,-95.350543,29.778389,-95.350545,29.779764,no,sin as-built,0,0,,
+ELYSIAN,7500,8000,-95.350545,29.779764,-95.350565,29.781139,no,sin as-built,0,0,,
+ELYSIAN,8000,8500,-95.350565,29.781139,-95.350584,29.782514,no,sin as-built,0,0,,
+ELYSIAN,8500,9000,-95.350584,29.782514,-95.350616,29.783889,no,sin as-built,0,0,,
+ELYSIAN,9000,9500,-95.350616,29.783889,-95.350948,29.785219,no,sin as-built,0,0,,
+ELYSIAN,9500,10000,-95.350948,29.785219,-95.351027,29.786590,no,sin as-built,0,0,,
+ELYSIAN,10000,10500,-95.351027,29.786590,-95.351068,29.787964,no,sin as-built,0,0,,
+ELYSIAN,10500,11000,-95.351068,29.787964,-95.351090,29.789339,no,sin as-built,0,0,,
+ELYSIAN,11000,11500,-95.351090,29.789339,-95.351119,29.790714,no,sin as-built,0,0,,
+ELYSIAN,11500,12000,-95.351119,29.790714,-95.351154,29.792088,no,sin as-built,0,0,,
+ELYSIAN,12000,12500,-95.351154,29.792088,-95.351193,29.793463,no,sin as-built,0,0,,
+ELYSIAN,12500,13000,-95.351193,29.793463,-95.351230,29.794837,no,sin as-built,0,0,,
+ELYSIAN,13000,13500,-95.351230,29.794837,-95.351274,29.796212,no,sin as-built,0,0,,
+ELYSIAN,13500,14000,-95.351274,29.796212,-95.351308,29.797586,no,sin as-built,0,0,,
+ELYSIAN,14000,14500,-95.351308,29.797586,-95.351341,29.798961,no,sin as-built,0,0,,
+ELYSIAN,14500,15000,-95.351341,29.798961,-95.351374,29.800336,no,sin as-built,0,0,,
+ELYSIAN,15000,15500,-95.351374,29.800336,-95.351414,29.801710,no,sin as-built,0,0,,
+ELYSIAN,15500,16000,-95.351414,29.801710,-95.351450,29.803085,no,sin as-built,0,0,,
+ELYSIAN,16000,16500,-95.351450,29.803085,-95.351485,29.804459,no,sin as-built,0,0,,
+ELYSIAN,16500,17000,-95.351485,29.804459,-95.351520,29.805834,no,sin as-built,0,0,,
+ELYSIAN,17000,17500,-95.351520,29.805834,-95.351562,29.807209,no,sin as-built,0,0,,
+ELYSIAN,17500,18000,-95.351562,29.807209,-95.351592,29.808583,no,sin as-built,0,0,,
+ELYSIAN,18000,18500,-95.351592,29.808583,-95.351630,29.809958,no,sin as-built,0,0,,
+ELYSIAN,18500,19000,-95.351630,29.809958,-95.351670,29.811332,no,sin as-built,0,0,,
+ELYSIAN,19000,19500,-95.351670,29.811332,-95.351689,29.812707,no,sin as-built,0,0,,
+ELYSIAN,19500,19555,-95.351689,29.812707,-95.351691,29.812858,no,sin as-built,0,0,,

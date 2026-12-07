@@ -1,0 +1,2 @@
+plan_set,corridor,sign,offset_ft,note
+# example: us-59-csj-0177-11-119-franklin-to-jensen,US59,1,-1234,"distance along corridor = sign * station_ft + offset_ft; corridors: US59 I10 I45 ELYSIAN (see gazetteer.json)"

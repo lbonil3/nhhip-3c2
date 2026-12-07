@@ -3,3 +3,5 @@ raw/
 *.pdf
 __pycache__/
 tools/search/rid.db
+tools/asbuilts/out/*.kmz
+tools/asbuilts/out/sheets.json
