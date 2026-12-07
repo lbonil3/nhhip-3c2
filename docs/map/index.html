@@ -47,20 +47,31 @@ button:hover{border-color:var(--ink)}
 .leaflet-tooltip{font:13px Figtree,system-ui,sans-serif}
 .note{font-size:13px;color:var(--muted);margin-top:12px}
 .note a{color:inherit}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--panel);color:var(--ink)}
+.leaflet-popup-content{font:13px/1.4 Figtree,system-ui,sans-serif;margin:12px 14px}
+.leaflet-popup-content b{font-weight:700}
+.leaflet-popup-content img{display:block;width:100%;margin:6px 0;border:1px solid var(--line);background:#fff}
+.leaflet-popup-content a{color:inherit}
+.pop .k{color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:12px;color:var(--muted);margin:2px 6px 4px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .leaflet-overlay-pane div.leaflet-image-layer{filter:invert(1) hue-rotate(180deg)}}
+:root[data-theme=dark] .leaflet-overlay-pane div.leaflet-image-layer{filter:invert(1) hue-rotate(180deg)}
 @media(max-width:760px){.app{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}.side{order:2;max-height:42vh;border-right:0;border-top:1px solid var(--line)}h1{font-size:22px}}
 </style>
 <div class="app">
 <aside class="side">
 <h1>Mapa NHHIP 3C-2</h1>
-<p class="lede">Esquemático de febrero 2026, ROW de julio 2026 y utilidades de febrero 2026, tomados de los KMZ de los RIDs de TxDOT. Las capas se cargan al activarlas.</p>
+<p class="lede">Esquemático de febrero 2026, ROW de julio 2026 y utilidades de febrero 2026, tomados de los KMZ de los RIDs de TxDOT, más los as-built ubicados por <code>tools/asbuilts</code>. Las capas se cargan al activarlas.</p>
 <div id="layers"></div>
 <div class="btns"><button id="fit" type="button">Ver todo el proyecto</button><button id="none" type="button">Apagar utilidades</button></div>
 <div class="status" id="status">Cargando el mapa…</div>
-<p class="note">Sin mapa base: las páginas de Claude no cargan imágenes de otros sitios, así que el fondo es el propio dibujo. Coordenadas WGS84 tal como vienen en los KMZ. Fuente: <a href="https://www.txdot.gov/business/road-bridge-maintenance/alternative-delivery/nhhip-3c2/rid.html">RIDs NHHIP 3C-2</a>.</p>
+<p class="note">Sin mapa base: las páginas de Claude no cargan imágenes de otros sitios, así que el fondo es el propio dibujo. Coordenadas WGS84 tal como vienen en los KMZ. Los as-built están ubicados en forma aproximada (estaciones y calles leídas por OCR; ±50–150 ft en el mejor caso): sirven para encontrar la hoja, no para medir. Fuente: <a href="https://www.txdot.gov/business/road-bridge-maintenance/alternative-delivery/nhhip-3c2/rid.html">RIDs NHHIP 3C-2</a>.</p>
 </aside>
 <div id="map" aria-label="Mapa del proyecto"></div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://unpkg.com/leaflet-imageoverlay-rotated@0.2.1/Leaflet.ImageOverlay.Rotated.js"></script>
 <script>
 {
 const dark = () => document.documentElement.dataset.theme === 'dark' || (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
@@ -96,6 +107,15 @@ const L_ = [
  ['Utilidades','sewer_big','Colectores sanitarios 120″ y 132″',()=>'#00a05a',4,0,1],
  ['Utilidades','u_storm','Pluvial (Ciudad)',()=>'#0aa6b8',1,0,0],
  ['Utilidades','u_abandoned','Abandonadas (3.4 MB)',MUTE,.6,0,0],
+ ['As-built (planos existentes)','ab_cov','Cobertura dentro del 3C-2',()=>'#00a05a',6,0,0],
+ ['As-built (planos existentes)','ab_sets','Límites de cada juego de planos',()=>'#6a3fb5',3,0,0],
+ ['As-built (planos existentes)','ab_sheets','Hojas ubicadas (clic: foto de la hoja)',()=>'#2e6f8e',0,0,0],
+ ['As-built (planos existentes)','ab_drain','Drenaje existente (tubos, cajones, sifones)',()=>'#0a5cff',0,0,0],
+ ['As-built (planos existentes)','ab_struct','Estructuras existentes',()=>'#c2410c',0,0,0],
+ ['As-built (planos existentes)','ab_ov_US59','Planos superpuestos US-59',()=>'#5a626d',0,.3,0],
+ ['As-built (planos existentes)','ab_ov_I10','Planos superpuestos I-10',()=>'#5a626d',0,.3,0],
+ ['As-built (planos existentes)','ab_ov_ELYSIAN','Planos superpuestos Elysian',()=>'#5a626d',0,.3,0],
+ ['As-built (planos existentes)','ab_ov_OTROS','Planos superpuestos Bikeway',()=>'#5a626d',0,.3,0],
  ['Contexto','historic','Propiedades históricas',()=>'#b5179e',0,0,1],
  ['Contexto','historic_dist','Distritos históricos',()=>'#b5179e',1,.08,0],
 ];
@@ -105,7 +125,7 @@ const st = document.getElementById('status');
 const box = document.getElementById('layers');
 let manifest = {}, groups = {}, loaded = {}, layers = {}, bounds = null;
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function swatch(d){const c=d[3]();if(d[1]==='historic')return `<span class="sw dot" style="background:${c}"></span>`;return d[5]?`<span class="sw fill" style="border-color:${c};background:color-mix(in srgb,${c} ${Math.round(d[5]*100)}%,transparent)"></span>`:`<span class="sw" style="border-color:${c};border-top-width:${Math.max(2,Math.min(5,d[4]*2))}px"></span>`}
+function swatch(d){const c=d[3]();if(['ab_sheets','ab_drain','ab_struct'].includes(d[1]))return `<span class="sw dot" style="background:${c}"></span>`;if(d[1]==='historic')return `<span class="sw dot" style="background:${c}"></span>`;return d[5]?`<span class="sw fill" style="border-color:${c};background:color-mix(in srgb,${c} ${Math.round(d[5]*100)}%,transparent)"></span>`:`<span class="sw" style="border-color:${c};border-top-width:${Math.max(2,Math.min(5,d[4]*2))}px"></span>`}
 function render(){
   let g='', html='';
   for (const d of L_) {
@@ -113,19 +133,50 @@ function render(){
     if (d[0] !== g) { g = d[0]; html += `<div class="grp">${esc(g)}</div>`; }
     const kb = Math.round(manifest[d[1]].bytes/1000);
     html += `<label class="row"><input type="checkbox" id="cb-${d[1]}" data-id="${d[1]}"${layers[d[1]]&&map.hasLayer(layers[d[1]])?' checked':''}>${swatch(d)}<span class="lab">${esc(d[2])}</span><span class="kb">${kb>999?(kb/1000).toFixed(1)+' MB':kb+' KB'}</span></label>`;
+    if (d[1]==='ab_cov') html += `<div class="legend">${Object.entries(COV).map(([k,c])=>`<span><i style="background:${c}"></i>${esc(k)}</span>`).join('')}</div>`;
+    if (d[1]==='ab_sheets') html += `<div class="legend">${Object.entries(CONF).map(([k,c])=>`<span><i style="background:${c}"></i>${esc(k)}</span>`).join('')}</div>`;
   }
   box.innerHTML = html;
+}
+const COV = {'con hojas ubicadas':'#00a05a','solo extensión del juego':'#e8b800','sin as-built':'#e6261f'};
+const CONF = {'alta':'#00a05a','media':'#2e6f8e','media-baja':'#8a5cf6','baja':'#9aa0a6'};
+const pv = (k, v) => v || v === 0 ? `<div><span class="k">${esc(k)}:</span> ${esc(v)}</div>` : '';
+const img = p => p.thumb ? `<a href="${esc(p.thumb)}" target="_blank" rel="noopener"><img src="${esc(p.thumb)}" alt="Hoja ${esc(p.page)}" loading="lazy"></a>` : '';
+const boxLink = p => p.box ? `<div><a href="${esc(p.box)}" target="_blank" rel="noopener">Paquete en Box</a> · ${esc(p.file)}</div>` : '';
+function abGeo(id, d, gj){
+  if (id==='ab_cov') return L.geoJSON(gj,{style:f=>({color:COV[f.properties.status]||'#999',weight:7,opacity:.75}),onEachFeature:(f,l)=>l.bindTooltip(esc(f.properties.name),{sticky:true}).bindPopup(`<div class="pop"><b>${esc(f.properties.name)}</b>${pv('Hojas de planta ubicadas',f.properties.sheets)}${pv('Hojas de drenaje',f.properties.drain)}</div>`)});
+  if (id==='ab_sets') return L.geoJSON(gj,{style:()=>({color:d[3](),weight:3,opacity:.8,dashArray:'2 6'}),onEachFeature:(f,l)=>{const p=f.properties;l.bindTooltip(esc(p.name),{sticky:true}).bindPopup(`<div class="pop"><b>${esc(p.name)}</b>${pv('Páginas',p.pages)}${pv('Límites según',p.limits)}${boxLink(p)}</div>`)}});
+  const pt = {ab_sheets:p=>({r:5,c:CONF[p.conf]||'#999'}), ab_drain:p=>({r:p.big_in>=96?10:p.big_in>=60?8:p.big_in>=30?6:4,c:p.flags?'#e6261f':'#0a5cff'}), ab_struct:p=>({r:6,c:'#c2410c'})}[id];
+  const pop = {
+    ab_sheets:p=>`<b>${esc(p.set)}</b><div>Página ${esc(p.page)} · ${esc(p.kind)}${p.year?' · '+esc(p.year):''}</div>${img(p)}${pv('Ubicación',p.conf+' — '+p.method)}${pv('Calles leídas',p.streets)}${pv('Rótulo (OCR)',p.title)}${boxLink(p)}`,
+    ab_drain:p=>`<b>${esc(p.sizes||'Drenaje')}</b><div>${esc(p.set)} · página ${esc(p.page)}</div>${img(p)}${pv('Menciones',p.flags)}${pv('Inlets',p.inlets)}${pv('Flowline (ft)',p.fl)}${pv('Caudales (cfs)',p.q)}${pv('Ubicación',p.conf)}<div class="k">Tamaños leídos por OCR: verificar en la hoja.</div>`,
+    ab_struct:p=>`<b>${esc(p.name)}</b><div>${esc(p.set)}</div>${img(p)}${pv('Páginas',p.pages)}${pv('Tipo',p.types)}${pv('Años',p.years)}${pv('Ubicación',p.conf)}`}[id];
+  const tip = {ab_sheets:p=>`${p.set} p.${p.page}`, ab_drain:p=>p.sizes||'Drenaje', ab_struct:p=>p.name}[id];
+  return L.geoJSON(gj,{pointToLayer:(f,ll)=>{const o=pt(f.properties);return L.circleMarker(ll,{radius:o.r,color:'#fff',weight:1,fillColor:o.c,fillOpacity:.9})},onEachFeature:(f,l)=>l.bindTooltip(esc(tip(f.properties))).bindPopup(`<div class="pop">${pop(f.properties)}</div>`,{maxWidth:360,minWidth:280})});
+}
+let ovData = null;
+async function abOverlays(id){
+  if (!ovData) ovData = await (await fetch('data/ab_overlays.json')).json();
+  const cid = id.replace('ab_ov_','');
+  const g = L.layerGroup();
+  for (const o of ovData.filter(o => o.corridor === cid)) {
+    const im = L.imageOverlay.rotated(o.img, L.latLng(o.tl), L.latLng(o.tr), L.latLng(o.bl), {opacity:.85, className:'abov', interactive:true});
+    im.bindTooltip(`${esc(o.set)} p.${o.page} · ${esc(o.kind)} · ubicación ${esc(o.conf)}`, {sticky:true});
+    g.addLayer(im);
+  }
+  return g;
 }
 function style(d){return {color:d[3](),weight:d[4],fillColor:d[3](),fillOpacity:d[5],opacity:.95,dashArray:d[1]==='row_prop'?'7 5':null}}
 async function load(id){
   if (layers[id]) return layers[id];
   const d = L_.find(x => x[1] === id);
   st.textContent = `Cargando ${d[2].toLowerCase()}…`;
+  if (id.startsWith('ab_ov_')) { const g = await abOverlays(id); layers[id] = g; st.textContent = `${Object.keys(layers).length} capas cargadas.`; return g; }
   const r = await fetch('data/' + manifest[id].file);
   const reader = r.body.getReader(); const chunks = []; let got = 0;
   for (;;) { const {done, value} = await reader.read(); if (done) break; chunks.push(value); got += value.length; st.textContent = `Cargando ${d[2].toLowerCase()}… ${(got/1e6).toFixed(1)} MB`; }
   const gj = JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));
-  const lyr = L.geoJSON(gj, {style: () => style(d), pointToLayer: (f, ll) => L.circleMarker(ll, {radius:6, color:'#fff', weight:1.5, fillColor:d[3](), fillOpacity:1}), onEachFeature: (f, l) => { if (f.properties && f.properties.name) l.bindTooltip(esc(f.properties.name)); else l.bindTooltip(esc(d[2]), {sticky:true}); }});
+  const lyr = id.startsWith('ab_') ? abGeo(id, d, gj) : L.geoJSON(gj, {style: () => style(d), pointToLayer: (f, ll) => L.circleMarker(ll, {radius:6, color:'#fff', weight:1.5, fillColor:d[3](), fillOpacity:1}), onEachFeature: (f, l) => { if (f.properties && f.properties.name) l.bindTooltip(esc(f.properties.name)); else l.bindTooltip(esc(d[2]), {sticky:true}); }});
   layers[id] = lyr;
   if (id === 'roadway') bounds = lyr.getBounds();
   st.textContent = `${Object.keys(layers).length} capas cargadas.`;
@@ -135,8 +186,8 @@ async function toggle(id, on){ const l = await load(id); if (on) l.addTo(map); e
 box.addEventListener('change', e => { const id = e.target.dataset.id; if (id) toggle(id, e.target.checked).catch(err => st.textContent = 'Error: ' + err.message); });
 document.getElementById('fit').onclick = () => { if (bounds) map.fitBounds(bounds, {padding:[20,20]}); };
 document.getElementById('none').onclick = () => { for (const d of L_) if (d[0]==='Utilidades' && layers[d[1]]) { map.removeLayer(layers[d[1]]); const cb=document.getElementById('cb-'+d[1]); if(cb) cb.checked=false; } };
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { for (const id in layers) { const d=L_.find(x=>x[1]===id); layers[id].setStyle(style(d)); } render(); });
-new MutationObserver(() => { for (const id in layers) { const d=L_.find(x=>x[1]===id); layers[id].setStyle(style(d)); } render(); }).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { for (const id in layers) { if (id.startsWith('ab_')) continue; const d=L_.find(x=>x[1]===id); layers[id].setStyle(style(d)); } render(); });
+new MutationObserver(() => { for (const id in layers) { if (id.startsWith('ab_')) continue; const d=L_.find(x=>x[1]===id); layers[id].setStyle(style(d)); } render(); }).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme']});
 (async () => {
   try {
     const m = await (await fetch('data/manifest.json')).json();

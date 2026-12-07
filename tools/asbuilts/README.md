@@ -7,6 +7,7 @@ python tools/asbuilts/extract.py   --work ~/asbuilts_work   # download (~1.3 GB)
 python tools/asbuilts/gazetteer.py                          # corridors + street crossings from Census TIGER (already in data/)
 python tools/asbuilts/analyze.py   --work ~/asbuilts_work   # locate sheets, drainage, structures, coverage -> out/
 python tools/asbuilts/build_kmz.py --work ~/asbuilts_work --split   # out/asbuilts_3c2.kmz + out/asbuilts_3c2_planos.kmz
+python tools/asbuilts/build_web.py --work ~/asbuilts_work           # as-built layers on the website map (docs/map)
 ```
 
 Needs `pdftoppm`, `tesseract`, and `pip install pymupdf pyproj pillow`. By default `extract.py` OCRs only plan-type sheets (plan & profile, layouts, drainage, culverts, storm sewer, geometrics: about 1,650 scanned pages, roughly 1.5 hours on 2 cores) plus every page with a text layer. Add `--all` to OCR the rest (traffic control, signing, standards...), which takes several hours.
