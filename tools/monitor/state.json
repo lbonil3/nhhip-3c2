@@ -51,10 +51,20 @@
   },
   "rfq": {
    "box": {
+    "https://txdot.box.com/s/6mh6mmyxnpesyys77dortn7vgac5fnju": {
+     "bytes": 119920,
+     "file_id": "f_2682872342230",
+     "name": "nhhip-3c2-fluor-team-members.pdf"
+    },
     "https://txdot.box.com/s/8is1jlop447u4osruowrd89bdyxaynuu": {
      "bytes": 132391,
      "file_id": "f_2406094021439",
      "name": "nhhip-3c2-rfq-forms-final.docx"
+    },
+    "https://txdot.box.com/s/8m5lb1epvrwmjx1u7z3bee1djqey7owc": {
+     "bytes": 104005,
+     "file_id": "f_2682872380477",
+     "name": "nhhip-3c2-kiewit-team-members.pdf"
     },
     "https://txdot.box.com/s/i4qgada51ikj1w3i9cbvhfgttnlyzx23": {
      "bytes": 1086430,
@@ -70,24 +80,34 @@
      "bytes": 1195952,
      "file_id": "f_2472620701698",
      "name": "nhhip-3c2-rfq-add1.pdf"
+    },
+    "https://txdot.box.com/s/sunw33ziyuieggcwk6aiphko3zkqbmap": {
+     "bytes": 119813,
+     "file_id": "f_2682873714324",
+     "name": "nhhip-3c2-wbcci-team-members.pdf"
     }
    },
    "docs": {
-    "https://txdot.box.com/s/8is1jlop447u4osruowrd89bdyxaynuu": "RFQ forms",
-    "https://txdot.box.com/s/i4qgada51ikj1w3i9cbvhfgttnlyzx23": "Request for Qualifications",
-    "https://txdot.box.com/s/lxpv4ko7s4tyii75yayidglip13ej5na": "RFQ forms",
-    "https://txdot.box.com/s/qd2gg1p7w9exm0wd4ufsftz9p6a86aev": "Request for Qualifications",
+    "https://txdot.box.com/s/6mh6mmyxnpesyys77dortn7vgac5fnju": "Fluor Enterprises, Inc.",
+    "https://txdot.box.com/s/8is1jlop447u4osruowrd89bdyxaynuu": "Original RFQ forms",
+    "https://txdot.box.com/s/8m5lb1epvrwmjx1u7z3bee1djqey7owc": "Kiewit Infrastructure South Co.",
+    "https://txdot.box.com/s/i4qgada51ikj1w3i9cbvhfgttnlyzx23": "Original Request for Qualifications",
+    "https://txdot.box.com/s/lxpv4ko7s4tyii75yayidglip13ej5na": "Addendum No. 1 RFQ forms",
+    "https://txdot.box.com/s/qd2gg1p7w9exm0wd4ufsftz9p6a86aev": "Addendum No. 1 Request for Qualifications",
+    "https://txdot.box.com/s/sunw33ziyuieggcwk6aiphko3zkqbmap": "WBCCI, LLC",
     "https://www.txdot.gov/content/dam/docs/commission/2026/0730/10.pdf": "Minute Order 117235",
-    "https://www.txdot.gov/content/dam/docs/division/ald/nhhip-3c-2/nhhip-3c2-dbc-term-sheet-final.pdf": "DBC Term Sheet",
-    "https://www.txdot.gov/content/dam/docs/division/ald/nhhip-3c-2/nhhip-3c2-rfq-add1-cover-letter.pdf": "Cover letter",
-    "https://www.txdot.gov/content/dam/docs/division/ald/nhhip-3c-2/nhhip-3c2-rfq-add1-summary-of-changes.pdf": "RFQ - Summary of Changes",
-    "https://www.txdot.gov/content/dam/docs/division/ald/nhhip-3c-2/nhhip-3c2-rfq-cover-letter-final.pdf": "Cover letter",
+    "https://www.txdot.gov/content/dam/docs/commission/2026/1216/7a-presentation.pdf": "Presentation",
+    "https://www.txdot.gov/content/dam/docs/commission/2026/1216/7a.pdf": "Minute Order 117348",
+    "https://www.txdot.gov/content/dam/docs/division/ald/nhhip-3c-2/nhhip-3c2-dbc-term-sheet-final.pdf": "Original DBC Term Sheet",
+    "https://www.txdot.gov/content/dam/docs/division/ald/nhhip-3c-2/nhhip-3c2-rfq-add1-cover-letter.pdf": "Addendum No. 1 cover letter",
+    "https://www.txdot.gov/content/dam/docs/division/ald/nhhip-3c-2/nhhip-3c2-rfq-add1-summary-of-changes.pdf": "Addendum No. 1 RFQ - Summary of Changes",
+    "https://www.txdot.gov/content/dam/docs/division/ald/nhhip-3c-2/nhhip-3c2-rfq-cover-letter-final.pdf": "Original cover letter",
     "https://www.txdot.gov/content/dam/docs/division/ald/nhhip-3c-2/nhhip-3c2-rfq-qa-matrix-add1.pdf": "RFQ Matrix No. 1",
     "https://www.txdot.gov/content/dam/docs/division/ald/nhhip-3c-2/nhhip-3c2-rfq-qa-matrix2.pdf": "RFQ Matrix No. 2"
    },
-   "hash": "f65b0bef2fb436ee",
+   "hash": "f3dbb63f3a2a6014",
    "status": 200,
-   "text": "North Houston Highway Improvement Project (NHHIP) 3C-2 - request for qualifications (RFQ)\nNorth Houston Highway Improvement Project (NHHIP) 3C-2\nNHHIP 3C-2 - pre-procurement information\nNHHIP 3C-2 - RID\nNHHIP 3C-2 - RFQ\nNorth Houston Highway Improvement Project (NHHIP) 3C-2\nNHHIP 3C-2 - pre-procurement information\nNHHIP 3C-2 - RID\nNHHIP 3C-2 - RFQ\nAuthorizations and approvals\nOn July 30, 2026, the Texas Transportation Commission, in Minute Order 117235 , authorized the issuance of an RFQ to design and construct the NHHIP 3C-2 Project (Project) in Harris County. TxDOT is seeking qualifications statements from teams interested in entering into a design-build contract in response to the RFQ. The Project includes realigning and reconstructing eight mainlanes and addition of four non-tolled managed lanes on Interstate 10, widening and realigning six to seven mainlanes on Interstate 45, and realigning and reconstructing eight mainlanes on Interstate 69.\nQualification teams\nOn October 23, 2026, TxDOT posted the list of teams that submitted QSs for the NHHIP 3C-2 Project. The teams are as follows:\nSearch\nTeams Partners\nFluor Enterprises, Inc. Fluor Enterprises, Inc.\nKiewit Infrastructure South Co. Kiewit Infrastructure South Co.\nWBCCI, LLC Williams Brothers Construction Co., Inc.\nRFQ documents\nTxDOT issued the original RFQ on August 14, 2026. There was one subsequent addendum. The documents are available below.\nOriginal\nSearch\nIssued Aug. 14, 2026\nCover letter\nRequest for Qualifications\nDBC Term Sheet\nRFQ forms\nAddendum No. 1\nSearch\nIssued Sept. 18, 2026\nCover letter\nRequest for Qualifications\nRFQ - Summary of Changes\nRFQ forms\nQuestion & answer (Q&A) matrices\nSearch\nDocument Date issued\nRFQ Matrix No. 1 Sept. 18, 2026\nRFQ Matrix No. 2 Oct. 1, 2026\nMore information\nNorth Houston Highway Improvement Project (NHHIP)\nNHHIP Segment 3\n-->",
+   "text": "North Houston Highway Improvement Project (NHHIP) 3C-2 - request for qualifications (RFQ)\nNorth Houston Highway Improvement Project (NHHIP) 3C-2\nNHHIP 3C-2 - pre-procurement information\nNHHIP 3C-2 - RID\nNHHIP 3C-2 - RFQ\nNorth Houston Highway Improvement Project (NHHIP) 3C-2\nNHHIP 3C-2 - pre-procurement information\nNHHIP 3C-2 - RID\nNHHIP 3C-2 - RFQ\nAuthorizations and approvals\nOn July 30, 2026, the Texas Transportation Commission, in Minute Order 117235 , authorized the issuance of an RFQ to design and construct the NHHIP 3C-2 Project (Project) in Harris County. TxDOT was seeking qualifications statements from teams interested in entering into a design-build contract in response to the RFQ. The Project includes realigning and reconstructing eight mainlanes and addition of four non-tolled managed lanes on Interstate 10, widening and realigning six to seven mainlanes on Interstate 45, and realigning and reconstructing eight mainlanes on Interstate 69.\nQualification teams\nOn October 23, 2026, TxDOT posted the list of teams that submitted QSs for the NHHIP 3C-2 Project. The teams are as follows:\nSearch\nTeams Partners\nFluor Enterprises, Inc. Fluor Enterprises, Inc.\nKiewit Infrastructure South Co. Kiewit Infrastructure South Co.\nWBCCI, LLC Williams Brothers Construction Co., Inc.\nRFQ documents\nTxDOT issued the original RFQ on August 14, 2026. There was one subsequent addendum. The documents are available below.\nOriginal\nSearch\nIssued Aug. 14, 2026\nOriginal cover letter\nOriginal Request for Qualifications\nOriginal DBC Term Sheet\nOriginal RFQ forms\nAddendum No. 1\nSearch\nIssued Sept. 18, 2026\nAddendum No. 1 cover letter\nAddendum No. 1 Request for Qualifications\nAddendum No. 1 RFQ - Summary of Changes\nAddendum No. 1 RFQ forms\nQuestion & answer (Q&A) matrices\nSearch\nDocument Date issued\nRFQ Matrix No. 1 Sept. 18, 2026\nRFQ Matrix No. 2 Oct. 1, 2026\nRFQ shortlist teams\nOn December 16, 2026, TxDOT announced the shortlist of the most qualified teams to compete for the NHHIP 3C-2 Project DBC. The teams are invited to submit a detailed proposal.\nTexas Transportation Commission meeting\nSearch\nDocuments\nPresentation\nMinute Order 117348\nTeam members\nSearch\nName\nFluor Enterprises, Inc.\nKiewit Infrastructure South Co.\nWBCCI, LLC\nMore information\nNorth Houston Highway Improvement Project (NHHIP)\nNHHIP Segment 3\n-->",
    "updated_notes": []
   },
   "rid": {
@@ -313,5 +333,5 @@
    ]
   }
  },
- "taken": "2026-12-27T19:37:53+00:00"
+ "taken": "2026-12-28T19:38:00+00:00"
 }
